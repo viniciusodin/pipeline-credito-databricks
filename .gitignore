@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dados gerados (não versionar volume)
+data/bronze/
+data/*.csv
+!data/amostra_emprestimos.csv
+
+# Databricks / Spark
+*.log
+ checkpoints/
+.DS_Store
+
+
+
+
+
+
+
+
+
+
+
