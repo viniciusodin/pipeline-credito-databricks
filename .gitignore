@@ -11,7 +11,7 @@ data/*.csv
 
 # Databricks / Spark
 *.log
- checkpoints/
+checkpoints/
 .DS_Store
 
 
